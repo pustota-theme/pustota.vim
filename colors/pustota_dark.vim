@@ -58,6 +58,7 @@ hi link LineNrBelow LineNr
 
 hi Structure guifg=#b3b1ad guibg=NONE ctermfg=145 ctermbg=NONE
 
+" Python
 hi pythonBuiltin       guifg=#b3b1ad guibg=NONE ctermfg=145 ctermbg=NONE
 hi pythonExceptions    guifg=#b3b1ad guibg=NONE ctermfg=145 ctermbg=NONE
 hi pythonDecoratorName guifg=#b3b1ad guibg=NONE ctermfg=145 ctermbg=NONE
@@ -67,6 +68,28 @@ hi pythonEllipsis      guifg=#e6b450 guibg=NONE ctermfg=179 ctermbg=NONE
 hi pythonAnnotations   guifg=#b3b1ad guibg=NONE ctermfg=145 ctermbg=NONE
 hi pythonException     guifg=#b3b1ad guibg=NONE ctermfg=145 ctermbg=NONE
 hi pythonClass         guifg=#59c2ff guibg=NONE ctermfg=75 ctermbg=NONE
+
+" Rust
+hi rustCommentLineDoc        guifg=#626a73 gui=italic ctermfg=242 cterm=italic
+hi rustCommentBlockDoc       guifg=#626a73 gui=italic ctermfg=242 cterm=italic
+hi rustCommentDocCodeFence   guifg=#626a73 gui=italic ctermfg=242 cterm=italic
+hi rustMacro                 guifg=#b3b1ad ctermfg=145
+hi rustAssert                guifg=#b3b1ad ctermfg=145
+hi rustPanic                 guifg=#b3b1ad ctermfg=145
+hi rustMacroVariable         guifg=#b3b1ad ctermfg=145
+hi rustMacroRepeatDelimiters guifg=#b3b1ad ctermfg=145
+hi rustFuncCall              guifg=#b3b1ad ctermfg=145
+hi rustModPath               guifg=#b3b1ad ctermfg=145
+hi rustModPathSep            guifg=#b3b1ad ctermfg=145
+hi rustSelf                  guifg=#b3b1ad ctermfg=145
+hi rustSuper                 guifg=#b3b1ad ctermfg=145
+hi rustLifetime              guifg=#b3b1ad ctermfg=145
+hi rustLabel                 guifg=#b3b1ad ctermfg=145
+hi rustDerive                guifg=#b3b1ad ctermfg=145
+hi rustAttribute             guifg=#b3b1ad ctermfg=145
+hi rustEnumVariant           guifg=#b3b1ad ctermfg=145
+hi rustStorage               guifg=#ff8f40 ctermfg=209
+hi rustSigil                 guifg=#ff8f40 ctermfg=209
 
 let g:terminal_color_0  = '#00010a'
 let g:terminal_color_1  = '#ea6c73'
