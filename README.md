@@ -18,3 +18,18 @@
     colorscheme pustota_dark " or pustota_light
     ```
 3. restart vim
+
+## Other languages
+
+<details>
+<summary>Rust</summary>
+
+<p align="center">
+  <img src="imgs/rsdark.png" alt="dark rust example" width="900">
+</p>
+
+<p align="center">
+  <img src="imgs/rslight.png" alt="light rust example" width="900">
+</p>
+
+</details>
