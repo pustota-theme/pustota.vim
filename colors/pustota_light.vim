@@ -33,7 +33,7 @@ hi Identifier   guifg=#181b1f guibg=NONE ctermfg=234 ctermbg=NONE
 hi Function     guifg=#cc7e00 guibg=NONE ctermfg=172 ctermbg=NONE
 hi Statement    guifg=#d43811 guibg=NONE ctermfg=166 ctermbg=NONE
 hi PreProc      guifg=#d43811 guibg=NONE ctermfg=166 ctermbg=NONE
-hi Type         guifg=#007ada guibg=NONE ctermfg=32 ctermbg=NONE
+hi Type         guifg=#181b1f guibg=NONE ctermfg=234 ctermbg=NONE
 hi Special      guifg=#d43811 guibg=NONE ctermfg=166 ctermbg=NONE
 hi Underlined   gui=underline cterm=underline
 hi Ignore       guifg=#181b1f guibg=NONE ctermfg=234 ctermbg=NONE
@@ -56,6 +56,7 @@ hi link SpecialKey NonText
 hi link LineNrAbove LineNr
 hi link LineNrBelow LineNr
 
+" Python
 hi pythonBuiltin       guifg=#000000 guibg=NONE ctermfg=16 ctermbg=NONE
 hi pythonExceptions    guifg=#181b1f guibg=NONE ctermfg=234 ctermbg=NONE
 hi pythonDecoratorName guifg=#000000 guibg=NONE ctermfg=16 ctermbg=NONE
@@ -65,6 +66,28 @@ hi pythonEllipsis      guifg=#ab8600 guibg=NONE ctermfg=136 ctermbg=NONE
 hi pythonClass         guifg=#000000 guibg=NONE ctermfg=16 ctermbg=NONE
 hi pythonType          guifg=#000000 guibg=NONE ctermfg=16 ctermbg=NONE
 hi pythonOperator      guifg=#ff9900 guibg=NONE ctermfg=208 ctermbg=NONE
+
+" Rust
+hi rustCommentLineDoc        guifg=#737b84 gui=italic ctermfg=244 cterm=italic
+hi rustCommentBlockDoc       guifg=#737b84 gui=italic ctermfg=244 cterm=italic
+hi rustCommentDocCodeFence   guifg=#737b84 gui=italic ctermfg=244 cterm=italic
+hi rustMacro                 guifg=#181b1f ctermfg=234
+hi rustAssert                guifg=#181b1f ctermfg=234
+hi rustPanic                 guifg=#181b1f ctermfg=234
+hi rustMacroVariable         guifg=#181b1f ctermfg=234
+hi rustMacroRepeatDelimiters guifg=#181b1f ctermfg=234
+hi rustFuncCall              guifg=#181b1f ctermfg=234
+hi rustModPath               guifg=#181b1f ctermfg=234
+hi rustModPathSep            guifg=#181b1f ctermfg=234
+hi rustSelf                  guifg=#181b1f ctermfg=234
+hi rustSuper                 guifg=#181b1f ctermfg=234
+hi rustLifetime              guifg=#181b1f ctermfg=234
+hi rustLabel                 guifg=#181b1f ctermfg=234
+hi rustDerive                guifg=#181b1f ctermfg=234
+hi rustAttribute             guifg=#181b1f ctermfg=234
+hi rustEnumVariant           guifg=#181b1f ctermfg=234
+hi rustStorage               guifg=#d43811 ctermfg=166
+hi rustSigil                 guifg=#d43811 ctermfg=166
 
 let g:terminal_color_0  = '#000000'
 let g:terminal_color_1  = '#ea6c6d'
