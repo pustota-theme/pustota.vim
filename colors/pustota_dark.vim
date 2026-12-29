@@ -91,6 +91,80 @@ hi rustEnumVariant           guifg=#b3b1ad ctermfg=145
 hi rustStorage               guifg=#ff8f40 ctermfg=209
 hi rustSigil                 guifg=#ff8f40 ctermfg=209
 
+" Go
+if !exists('g:go_highlight_functions')
+  let g:go_highlight_functions = 1
+endif
+if !exists('g:go_highlight_operators')
+  let g:go_highlight_operators = 1
+endif
+hi goComment                   guifg=#626a73 gui=italic ctermfg=242 cterm=italic
+hi goPackageComment            guifg=#626a73 gui=italic ctermfg=242 cterm=italic
+hi goTodo                      guifg=#ff8f40 ctermfg=209
+hi goGenerate                  guifg=#ff8f40 ctermfg=209
+hi goGenerateVariables         guifg=#ff8f40 ctermfg=209
+hi goPackage                   guifg=#ff8f40 ctermfg=209
+hi goImport                    guifg=#ff8f40 ctermfg=209
+hi goVar                       guifg=#ff8f40 ctermfg=209
+hi goConst                     guifg=#ff8f40 ctermfg=209
+hi goDeclaration               guifg=#ff8f40 ctermfg=209
+hi goStatement                 guifg=#ff8f40 ctermfg=209
+hi goConditional               guifg=#ff8f40 ctermfg=209
+hi goRepeat                    guifg=#ff8f40 ctermfg=209
+hi goLabel                     guifg=#ff8f40 ctermfg=209
+hi goDeclType                  guifg=#ff8f40 ctermfg=209
+hi goTypeDecl                  guifg=#ff8f40 ctermfg=209
+hi goType                      guifg=#b3b1ad ctermfg=145
+hi goSignedInts                guifg=#b3b1ad ctermfg=145
+hi goUnsignedInts              guifg=#b3b1ad ctermfg=145
+hi goFloats                    guifg=#b3b1ad ctermfg=145
+hi goComplexes                 guifg=#b3b1ad ctermfg=145
+hi goTypeName                  guifg=#b3b1ad ctermfg=145
+hi goReceiverType              guifg=#b3b1ad ctermfg=145
+hi goTypeConstructor           guifg=#b3b1ad ctermfg=145
+hi goExtraType                 guifg=#b3b1ad ctermfg=145
+hi goBuiltins                  guifg=#b3b1ad ctermfg=145
+hi goParamName                 guifg=#b3b1ad ctermfg=145
+hi goReceiverVar               guifg=#b3b1ad ctermfg=145
+hi goField                     guifg=#b3b1ad ctermfg=145
+hi goBoolean                   guifg=#e6b450 ctermfg=179
+hi goPredefinedIdentifiers     guifg=#e6b450 ctermfg=179
+hi goDecimalInt                guifg=#e6b450 ctermfg=179
+hi goHexadecimalInt            guifg=#e6b450 ctermfg=179
+hi goOctalInt                  guifg=#e6b450 ctermfg=179
+hi goBinaryInt                 guifg=#e6b450 ctermfg=179
+hi goFloat                     guifg=#e6b450 ctermfg=179
+hi goHexadecimalFloat          guifg=#e6b450 ctermfg=179
+hi goImaginaryDecimal          guifg=#e6b450 ctermfg=179
+hi goImaginaryHexadecimal      guifg=#e6b450 ctermfg=179
+hi goImaginaryOctal            guifg=#e6b450 ctermfg=179
+hi goImaginaryBinary           guifg=#e6b450 ctermfg=179
+hi goImaginaryFloat            guifg=#e6b450 ctermfg=179
+hi goImaginaryHexadecimalFloat guifg=#e6b450 ctermfg=179
+hi goString                    guifg=#c2d94c ctermfg=149
+hi goRawString                 guifg=#c2d94c ctermfg=149
+hi goImportString              guifg=#c2d94c ctermfg=149
+hi goCharacter                 guifg=#c2d94c ctermfg=149
+hi goEscapeOctal               guifg=#c2d94c ctermfg=149
+hi goEscapeC                   guifg=#c2d94c ctermfg=149
+hi goEscapeX                   guifg=#c2d94c ctermfg=149
+hi goEscapeU                   guifg=#c2d94c ctermfg=149
+hi goEscapeBigU                guifg=#c2d94c ctermfg=149
+hi goSpecialString             guifg=#c2d94c ctermfg=149
+hi goFormatSpecifier           guifg=#c2d94c ctermfg=149
+hi goEscapeError               guifg=#ff8f40 ctermfg=209
+hi goFunction                  guifg=#ffb454 ctermfg=215
+hi goFunctionCall              guifg=#ffb454 ctermfg=215
+hi goOperator                  guifg=#ff8f40 ctermfg=209
+hi goPointerOperator           guifg=#ff8f40 ctermfg=209
+hi goVarArgs                   guifg=#ff8f40 ctermfg=209
+hi goSpaceError                guifg=#ff8f40 ctermfg=209
+hi goBuildKeyword              guifg=#ff8f40 ctermfg=209
+hi goBuildDirectives           guifg=#b3b1ad ctermfg=145
+hi goBuildComment              guifg=#626a73 ctermfg=242
+hi goBuildCommentStart         guifg=#626a73 ctermfg=242
+hi goCoverageNormalText        guifg=#626a73 ctermfg=242
+
 let g:terminal_color_0  = '#00010a'
 let g:terminal_color_1  = '#ea6c73'
 let g:terminal_color_2  = '#91b362'
